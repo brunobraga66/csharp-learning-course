@@ -1,0 +1,11 @@
+# .NET build outputs
+**/bin/
+**/obj/
+.vs/
+.vscode/
+*.user
+*.suo
+.env
+Thumbs.db
+desktop.ini
+.DS_Store
