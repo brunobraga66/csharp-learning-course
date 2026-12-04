@@ -171,6 +171,8 @@ Each exercise is an independent console project. Add your solution to `Program.c
 | 🐍 Python | [Python Learning Course](https://github.com/brunoraga/python-learning-course) | Programming fundamentals and scripting |
 | 💜 C# | **You are here** | .NET and object-oriented programming |
 | 🦀 Rust | [Rust Learning Course](https://github.com/brunoraga/rust-learning-course) | Ownership, reliability and systems programming |
+| 🗃️ SQL | [SQL Learning Course](https://github.com/brunoraga/sql-learning-course) | Relational databases and querying |
+| 🐘 PostgreSQL | [PostgreSQL Learning Course](https://github.com/brunoraga/postgresql-learning-course) | Database development and operations |
 
 ---
 
