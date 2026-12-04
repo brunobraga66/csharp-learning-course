@@ -175,13 +175,18 @@ Keep `exercises/` unchanged and write your code in the matching file under `solu
 
 ## 🌐 My learning series
 
-| Language | Repository | Focus |
-| :--- | :--- | :--- |
-| 🐍 Python | [Python Learning Course](https://github.com/brunoraga/python-learning-course) | Programming fundamentals and scripting |
-| 💜 C# | **You are here** | .NET and object-oriented programming |
-| 🦀 Rust | [Rust Learning Course](https://github.com/brunoraga/rust-learning-course) | Ownership, reliability and systems programming |
-| 🗃️ SQL | [SQL Learning Course](https://github.com/brunoraga/sql-learning-course) | Relational databases and querying |
-| 🐘 PostgreSQL | [PostgreSQL Learning Course](https://github.com/brunoraga/postgresql-learning-course) | Database development and operations |
+- [🐍 Python](https://github.com/brunoraga/python-learning-course)
+- 💜 C# — **You are here**
+- [🦀 Rust](https://github.com/brunoraga/rust-learning-course)
+- [🗃️ SQL](https://github.com/brunoraga/sql-learning-course)
+- [🐘 PostgreSQL](https://github.com/brunoraga/postgresql-learning-course)
+- [🏭 Structured Text](https://github.com/brunoraga/structured-text-learning-course)
+- [🔌 C](https://github.com/brunoraga/c-learning-course)
+- [🧠 Algorithms & Data Structures](https://github.com/brunoraga/algorithms-and-data-structures-learning-course)
+- [⚙️ C++](https://github.com/brunoraga/cpp-learning-course)
+- [🐧 Linux & Bash](https://github.com/brunoraga/linux-bash-learning-course)
+- [🐳 Docker](https://github.com/brunoraga/docker-learning-course)
+- [🌿 Git & GitHub](https://github.com/brunoraga/git-learning-course)
 
 ---
 
